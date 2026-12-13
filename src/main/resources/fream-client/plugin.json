@@ -1,0 +1,6 @@
+{
+  "level": "ui",
+  "title": {"en": "Example UI", "de": "Beispiel UI"},
+  "script": "ui.js",
+  "network": []
+}
